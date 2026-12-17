@@ -1,16 +1,19 @@
-## Hi there 👋
+# Olá, eu sou a Daiane Darlin 👋
 
-<!--
-**DaianeDarlin/DaianeDarlin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Análise e Desenvolvimento de Sistemas, formada em Marketing e com experiência em gestão e rotinas administrativas.
 
-Here are some ideas to get you started:
+Estou aprendendo programação desde o básico, em passinhos, e registrando aqui meus primeiros projetos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## O que estou aprendendo agora
+
+- Lógica de programação
+- Variáveis e atribuição
+- Como mostrar resultados na tela com `print`
+
+## Meus primeiros projetos
+
+- **Calculadora de chaveiros** — calcula o total de uma encomenda a partir do preço e da quantidade, usando exemplos da minha papelaria.
+
+## Um pouco sobre mim
+
+Gosto de transformar problemas do dia a dia em soluções simples. Minha experiência com atendimento, gestão de pessoas, estoque e administração me ajuda a entender o que um sistema precisa resolver na prática.
